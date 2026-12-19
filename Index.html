@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Welcome 2027 – You’re Invited</title>
+<meta name="claude:search" content="An animated New Year's Eve party invitation for extended family: black and gold with fireworks, confetti and chasing coloured lights. It has a Google Maps link to the venue and a click-to-RSVP guest list that opens a WhatsApp reply.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--g:#deb86e;--gl:#f6e0aa;--cr:#f8eee0;--bg:#0b0907;--bx:#14110d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0907}}
+:root[data-theme="dark"]{--bg:#0b0907}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(ellipse at 50% 30%,#2a241c,#000 75%) fixed #000;background-color:var(--bg);color:var(--cr);font:17px/1.5 Lora,Georgia,serif;overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.frame{position:relative;z-index:1;width:calc(100% - 24px);max-width:480px;margin:12px auto;padding:30px 20px 26px;min-height:calc(100vh - 24px);min-height:calc(100dvh - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;justify-content:space-around;border:3px solid var(--g);border-radius:36px;text-align:center;background:rgba(8,6,4,.35)}
+.frame:before{content:"";position:absolute;inset:12px;border:1px solid rgba(222,184,110,.55);border-radius:20px;pointer-events:none}
+#lt{position:absolute;inset:-3px;width:calc(100% + 6px);height:calc(100% + 6px);pointer-events:none}
+.r{opacity:0;transform:translateY(8px);animation:up .9s ease forwards;animation-delay:var(--d,0s)}
+@keyframes up{to{opacity:1;transform:none}}
+.cap{letter-spacing:.2em;font-size:13px;color:var(--g);text-transform:uppercase}
+.it{font-style:italic;font-size:clamp(18px,3.2vh,24px);margin:0}
+.y{font-size:clamp(58px,min(20vw,11vh),100px);line-height:1;margin:0;background:linear-gradient(100deg,#deb86e 35%,#fff6cf 50%,#deb86e 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .9s ease forwards,sh 4s linear infinite;animation-delay:var(--d),2s}
+@keyframes sh{to{background-position:-250% 0}}
+.fam{font-size:clamp(19px,3.4vh,26px);font-weight:500;color:var(--gl);margin:0}
+.p{color:#ff8cb9}.a{color:#6ee1e6}.o{color:#ffb250}
+.dv{display:flex;align-items:center;gap:10px;width:260px;max-width:100%;margin:0 auto}
+.dv:before,.dv:after{content:"";flex:1;height:1px;background:var(--g)}
+.dv i{width:9px;height:9px;background:var(--g);transform:rotate(45deg)}
+.tag{font-style:italic;font-size:clamp(14px,2.4vh,18px);line-height:1.35;color:#efe3cf;max-width:340px;margin:0 auto}
+.dt{font-size:clamp(19px,3.3vh,26px);font-weight:500;margin:0}
+.ev{font-style:italic;font-size:clamp(17px,2.8vh,24px);color:var(--gl);margin:0}
+.ad{display:block;color:inherit;text-decoration:none;font-size:clamp(14px,2.3vh,18px);line-height:1.35}
+.ad b{font-size:clamp(15px,2.5vh,20px)}
+.btn{display:inline-block;margin:10px 4px 0;padding:11px 22px;border-radius:30px;border:1px solid var(--g);background:transparent;color:var(--gl);font:500 16px Lora,Georgia,serif;text-decoration:none;cursor:pointer}
+.btn.f{background:linear-gradient(135deg,#deb86e,#b98c3e);color:#1a1209;border:0;font-weight:600}
+#rs{position:fixed;inset:0;z-index:5;background:rgba(0,0,0,.72);display:flex;align-items:flex-end;justify-content:center}
+#rs[hidden]{display:none}
+.sh{width:100%;max-width:480px;max-height:92vh;overflow:auto;background:var(--bx);border:1px solid var(--g);border-bottom:0;border-radius:22px 22px 0 0;padding:20px 20px calc(24px + env(safe-area-inset-bottom,0px));text-align:left}
+.sh h2{margin:0 0 6px;font-weight:500;color:var(--gl)}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ch button{padding:8px 14px;border-radius:20px;border:1px solid #6b5830;background:transparent;color:var(--cr);font:16px Lora,Georgia,serif;cursor:pointer}
+.ch button.on{background:var(--g);color:#1a1209;border-color:var(--g)}
+input,select,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #5a4a2c;background:#0b0907;color:var(--cr);font:16px Lora,Georgia,serif}
+#er,#ms{color:#ff9a9a;min-height:1.2em;margin:6px 0 0;font-size:15px}
+.ho{text-align:center;margin-top:14px}
+.frame .btn{margin:0;padding:9px 20px;font-size:15px}
+.rw{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0;border-bottom:1px solid #2a2418}
+.rw span{width:100%;font-size:19px}
+.rw button{flex:1;min-width:130px;padding:9px 10px;border-radius:20px;border:1px solid #6b5830;background:transparent;color:var(--cr);font:500 15px Lora,Georgia,serif;cursor:pointer}
+.rw button.yes.on{background:#6ee696;color:#0b1a10;border-color:#6ee696}
+.rw button.no.on{background:#ff9a9a;color:#2a0b0b;border-color:#ff9a9a}
+.none{color:#bfae8d;font-style:italic}
+</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style></head>
+<body>
+<canvas id="bg" width="768" height="1356"></canvas>
+<main class="frame">
+<canvas id="lt" width="732" height="1682"></canvas>
+<div class="cap r" style="--d:.1s">You are cordially invited</div>
+<div class="dv r" style="--d:.3s"><i></i></div>
+<p class="it r" style="--d:.6s">Welcome</p>
+<h1 class="y r" style="--d:.9s">2027</h1>
+<div class="fam r" style="--d:1.4s">with <span class="p">Family</span>, <span class="a">Fun</span> &amp; <span class="o">Food</span></div>
+<div class="dv r" style="--d:1.7s"><i></i></div>
+<p class="tag r" style="--d:2s">Join us as we celebrate the new beginning, with hope for a brighter and better year ahead.</p>
+<p class="dt r" style="--d:2.6s">Thursday, 31st December 2026</p>
+<p class="ev r" style="--d:2.9s">Evening</p>
+<a class="ad r" style="--d:3.4s" id="mp" href="https://www.google.com/maps/search/?api=1&amp;query=29%2F1+Bhuban+Mukherjee+Lane+Salkia+Howrah+711106" target="_blank" rel="noopener"><b>29/1, Bhuban Mukherjee Lane</b><br>Salkia, Howrah – 711106</a>
+<a class="btn r" style="--d:3.6s" href="https://www.google.com/maps/search/?api=1&amp;query=29%2F1+Bhuban+Mukherjee+Lane+Salkia+Howrah+711106" target="_blank" rel="noopener">📍 Open location in Google Maps</a>
+<button class="btn f r" style="--d:3.9s" id="go" type="button">✉ Click to RSVP</button>
+</main>
+
+<div id="rs" hidden=""><div class="sh">
+<h2>RSVP</h2>
+<div id="rv" hidden="">
+<p class="cap" style="margin:0 0 6px">Tap yes or no for each person in your family, then send one reply</p>
+<div id="lst"></div>
+<p id="er"></p><p id="sm" class="cap">Attending 0 · Not attending 0 · Awaiting 3</p>
+<button class="btn f" id="sd" type="button" style="margin-left:0">Send RSVP on WhatsApp</button>
+<button class="btn" id="cl" type="button">Close</button>
+<div class="ho"><button class="btn" id="ed" type="button" hidden="">Host: edit guest list</button></div>
+</div>
+<div id="eh" hidden="">
+<div class="cap">Guest list – one name per line</div>
+<textarea id="ta" rows="10"></textarea>
+<button class="btn f" id="sv" type="button" style="margin-left:0">Save guest list</button>
+<button class="btn" id="eb" type="button">Back</button>
+<p id="ms"></p>
+</div>
+</div></div>
+
+<script type="application/json" id="g">{"guests":["Mr. Rudra Neil Mallick","Mrs. Aditi Mallick","Ms. Ranjini Mallick","Mr. Manindra Nath Mallick","Mrs. Archana Mallick","Mr. Biswajit Dutta","Mrs. Suparna Dutta","Mr. Riju Dutta","Mrs. Sarmistha Mallick","Mr. Subrata Dey","Mrs. Samadtita Dey","Mr. Ping Pong","Mr. Somak Mallick","Mrs. Suprita Mallick","Mr. Kaushik Kundu","Mrs. Sreejita Kundu","Mrs. Keka Dey","Mr. Sovan Raj Dey","Mrs. Madhumita Mondal","Ms. Meethi","Mr. Joy Raj Dey","Mrs. Sraboni Dey","Ms. Mishtu"]}</script>
+<script>
+const $=i=>document.getElementById(i);
+const COL=['#ff69aa','#46d7e1','#6e96ff','#ffaa3c','#6ee696','#b478fa'],GD=['#deb86e','#f6e0aa','#f8eee0'],D=Math.min(devicePixelRatio||1,2);
+/* ---------- background: sparkles, fireworks, confetti ---------- */
+const cv=$('bg'),cx=cv.getContext('2d');let W,H;
+function rs(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0)}
+rs();addEventListener('resize',rs);
+const ALL=[...COL,...GD];
+const conf=[...Array(42)].map(()=>({x:Math.random(),y:Math.random(),v:.5+Math.random(),p:Math.random()*6.3,c:ALL[Math.random()*9|0],s:3+Math.random()*3}));
+const sp=[...Array(55)].map(()=>({x:Math.random(),y:Math.random(),p:Math.random()*6.3,r:2+Math.random()*5}));
+let fw=[];
+function burst(){fw.push({x:W*(.08+Math.random()*.84),y:H*(.08+Math.random()*.6),c:COL[Math.random()*6|0],t:0,n:28,R:55+Math.random()*45})}
+setInterval(burst,1400);burst();
+/* ---------- border lights ---------- */
+const fr=document.querySelector('.frame'),lc=$('lt'),lx=lc.getContext('2d');let LW=0,LH=0;
+function lsz(){LW=fr.offsetWidth+6;LH=fr.offsetHeight+6;lc.width=LW*D;lc.height=LH*D;lx.setTransform(D,0,0,D,0,0)}
+new ResizeObserver(lsz).observe(fr);lsz();
+function lights(t){
+ lx.clearRect(0,0,LW,LH);const o=10,pts=[];
+ for(let x=60;x<LW-50;x+=34)pts.push([x,o]);
+ for(let y=60;y<LH-50;y+=34)pts.push([LW-o,y]);
+ for(let x=LW-60;x>50;x-=34)pts.push([x,LH-o]);
+ for(let y=LH-60;y>50;y-=34)pts.push([o,y]);
+ pts.forEach((p,n)=>{const w=(Math.sin(n*.55-t*4)+1)/2,r=1.8+w*1.6;lx.fillStyle=COL[n%6];
+  lx.globalAlpha=.15+.2*w;lx.beginPath();lx.arc(p[0],p[1],r*2.4,0,7);lx.fill();
+  lx.globalAlpha=.55+.45*w;lx.beginPath();lx.arc(p[0],p[1],r,0,7);lx.fill()});
+ [[12,12],[LW-12,12],[LW-12,LH-12],[12,LH-12]].forEach((p,k)=>{const w=(Math.sin(t*2.6+k*1.6)+1)/2;
+  lx.globalAlpha=.2+.25*w;lx.fillStyle=COL[(k*2+1)%6];lx.beginPath();lx.arc(p[0],p[1],14,0,7);lx.fill();
+  lx.globalAlpha=1;lx.fillStyle=GD[0];lx.beginPath();lx.arc(p[0],p[1],8,0,7);lx.fill();
+  lx.fillStyle=COL[(k*2+1)%6];lx.globalAlpha=.7+.3*w;lx.beginPath();lx.arc(p[0],p[1],5,0,7);lx.fill()});
+ lx.globalAlpha=1}
+/* ---------- animation loop ---------- */
+let last=0;
+function frame(ts){
+ const t=ts/1000,dt=Math.min(.05,t-last);last=t;cx.clearRect(0,0,W,H);
+ sp.forEach(s=>{const a=(Math.sin(t*2.4+s.p)+1)/2;if(a>.25){const x=s.x*W,y=s.y*H,r=s.r*a;cx.strokeStyle='rgba(246,224,170,'+a+')';cx.beginPath();cx.moveTo(x-r,y);cx.lineTo(x+r,y);cx.moveTo(x,y-r);cx.lineTo(x,y+r);cx.stroke()}});
+ fw=fw.filter(f=>f.t<1.8);
+ fw.forEach(f=>{f.t+=dt;const al=Math.max(0,1-f.t/1.8)*.85;cx.fillStyle=cx.strokeStyle=f.c;
+  for(let k=0;k<f.n;k++){const a=6.283*k/f.n+.3,v=.75+.25*((k*7)%5)/4;
+   const pos=q=>{const r=f.R*(1-Math.exp(-q*6));return[f.x+Math.cos(a)*r*v,f.y+Math.sin(a)*r*v+40*q*q]};
+   const p=pos(f.t),p0=pos(Math.max(0,f.t-.15));
+   cx.globalAlpha=al*.5;cx.beginPath();cx.moveTo(p0[0],p0[1]);cx.lineTo(p[0],p[1]);cx.stroke();
+   cx.globalAlpha=al;cx.beginPath();cx.arc(p[0],p[1],1.8,0,7);cx.fill()}});
+ conf.forEach(c=>{const y=(c.y*H+t*55*c.v)%(H+30)-15,x=c.x*W+Math.sin(t*c.v+c.p)*12;
+  cx.save();cx.translate(x,y);cx.rotate(t*c.v*2+c.p);cx.globalAlpha=.6;cx.fillStyle=c.c;cx.fillRect(-c.s,-c.s*.25,c.s*2,c.s*.5*(.4+Math.abs(Math.sin(t*2+c.p))));cx.restore()});
+ cx.globalAlpha=1;lights(t);requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+
+/* ---------- RSVP ---------- */
+const G=JSON.parse($('g').textContent);G.guests=G.guests||[];
+$('rs').hidden=true;$('ed').hidden=true;$('eh').hidden=true;
+let ans={},DB=null;
+const gid=n=>{let h=5381;for(const c of n)h=(h*33^c.charCodeAt(0))>>>0;return 'g'+h.toString(36)};
+function rows(){const L=$('lst');L.replaceChildren();
+ if(!G.guests.length){const p=document.createElement('p');p.className='none';p.textContent='The guest list is being prepared \u2013 please check back soon.';L.appendChild(p)}
+ G.guests.forEach(n=>{const r=document.createElement('div');r.className='rw';const s=document.createElement('span');s.textContent=n;r.appendChild(s);
+  [['yes','Yes, I will attend'],['no','No, can\u2019t, sorry']].forEach(([k,t])=>{const b=document.createElement('button');b.type='button';b.className=k+(ans[gid(n)]===k?' on':'');b.textContent=t;b.onclick=()=>pick(n,k);r.appendChild(b)});L.appendChild(r)});
+ }
+function pick(n,k){const i=gid(n);if(ans[i]===k)delete ans[i];else ans[i]=k;rows()}
+function send(){const y=G.guests.filter(n=>ans[gid(n)]==='yes'),no=G.guests.filter(n=>ans[gid(n)]==='no');
+ if(!y.length&&!no.length){$('er').textContent='Please tap yes or no beside at least one name.';return}
+ $('er').textContent='';
+ const m='RSVP \u2013 Welcome 2027, Thu 31 Dec 2026'+(y.length?'\nAttending: '+y.join(', '):'')+(no.length?'\nNot attending: '+no.join(', '):'');
+ const a=document.createElement('a');a.href='https://wa.me/919581281523?text='+encodeURIComponent(m);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
+$('go').onclick=()=>{rows();$('er').textContent='';$('rv').hidden=false;$('eh').hidden=true;$('rs').hidden=false};
+$('cl').onclick=()=>{$('rs').hidden=true};
+$('sd').onclick=send;
+$('rs').onclick=e=>{if(e.target===$('rs'))$('rs').hidden=true};
+/* ---------- host: edit guest list (owner only) ---------- */
+(async()=>{try{const u=await claude.use('user');if(u&&await u.isOwner())$('ed').hidden=false}catch(e){}})();
+$('ed').onclick=()=>{$('ta').value=G.guests.join('\n');$('ms').textContent='';$('rv').hidden=true;$('eh').hidden=false};
+$('eb').onclick=()=>{$('eh').hidden=true;$('rv').hidden=false};
+$('sv').onclick=async()=>{
+ const names=[...new Set($('ta').value.split('\n').map(s=>s.trim()).filter(Boolean))].slice(0,300);
+ try{const a=await claude.use('artifact');if(!a){$('ms').textContent='Saving is not available in this view.';return}
+  G.guests=names;$('g').textContent=JSON.stringify(G).replace(/</g,'\\u003c');
+  $('rs').hidden=true;$('ed').hidden=true;$('eh').hidden=true;$('lst').replaceChildren();
+  await a.publish('<!doctype html>\n'+document.documentElement.outerHTML)}
+ catch(e){$('rs').hidden=false;$('eh').hidden=false;$('ms').textContent='Could not save: '+(e.message||e.code||'try again')}};
+</script>
+
+</body></html>
